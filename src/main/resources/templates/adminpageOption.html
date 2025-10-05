@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+      header{
+            background-color:black;
+            /* backface-visibility:initial; */
+            padding-top: 2%;
+            padding-bottom: 2%;
+            font-size: larger;
+            /* font-size: 30px; */
+        }
+        a{
+            color: white;
+        }
+        #visa{
+            margin-left: 5%;
+        }
+        #evisa{
+
+            /* margin: 20%; */
+            margin-left: 30%;
+            margin-top: 5%;
+            text-align: center;
+
+        }
+        #log{
+            margin-right: 3%;
+            margin-left: 18%;
+        }
+        #content{
+            color: black;
+            /* background-color: rgb(132, 232, 232); */
+            /* padding-right: 20%; */
+            /* margin-right: 75%; */
+
+            font-size: 150%;
+        }
+        #container{
+            /* margin-left: 50%; */
+            background-image: url("https://www.shutterstock.com/image-vector/airplane-cloud-blue-passport-luggage-260nw-2305845281.jpg");
+            
+            backface-visibility: hidden;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position-x: right;
+            background-position-y: center;
+            
+            /* background-attachment: ; */
+            /* background-size: 1000px; */
+            /* background-size: cover; */
+            /* background-repeat: no-repeat; */
+        }
+        #container1{
+            font-size: 25px;
+            margin-left:auto;
+            margin-top:auto ;
+        }
+        <!-- a.a12{
+
+            /* padding: 5%; */
+            padding-left: 2%;
+            /* margin-bottom: 5%; */
+
+        } -->
+        #a1,#a2,#a3,#a4,#a5{
+            margin-bottom: 5%;
+            padding-bottom: 4%;
+        }
+
+    </style>
+
+</head>
+<body>
+        <div >
+        <header>
+
+            <a id="visa">Visa</a>
+            <a id="evisa">eVisa India</a>
+
+            <a th:href="@{/login}" id="log">Login</a>
+            <a th:href="@{/userRegister}" id="reg">Register</a>
+        </header>
+    </div>
+
+    <div id="container">
+        <!-- <a th:href="@{/option}"><img src="https://static.thenounproject.com/png/1053750-200.png" alt="options" height="20px" width="20px"></a> -->
+       <!-- <button style=""></button> -->
+        <!-- <button style="<img src="https://static.thenounproject.com/png/1053750-200.png" alt="options" height="20px" width="20px"""></button>></button>       -->
+        
+        <div>
+            <button></button>
+        </div>
+        
+        <div id="content">
+            <a th:href="@{/watch}" class="a12" id="a1">Watch</a><br>
+            <a th:href="@{/calender}" class="a12" id="a2">Calender</a><br>
+            <a th:href="@{/calculate}" class="a12" id="a3">Visa Charge</a><br>
+            <a th:href="@{/contact}" class="a12" id="a4">Contact us</a><br>
+             <a th:href="@{/adminlogin}" class="a12" id="a5">Admin Login</a>
+            
+        </div>
+
+
+
+        <div id="container1">
+                    <img src="" alt="">
+            <img src="https://www.shutterstock.com/image-vector/airplane-cloud-blue-passport-luggage-260nw-2305845281.jpg" alt="image" height="250px" width="250px">
+            <h3>Travel the World from evisa </h3>
+            <h3>Travel free </h3>
+        </div>
+    </div>
+</body>
+</html>

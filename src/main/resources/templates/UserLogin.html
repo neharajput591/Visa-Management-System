@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login</title>
+
+    <style>
+        /* Body styling */
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            /* min-height: 100vh; */
+            background-image: url("https://www.shutterstock.com/image-photo/cheerful-middle-eastern-freelancer-man-260nw-2142805773.jpg");
+            background-repeat: no-repeat;
+            /* background-position: ; */
+            background-size: cover;
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #003399);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+} */
+
+/* Container styling */
+/* div {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+} */
+
+/* Heading */
+h3 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+Form layout
+
+/* .log-form{
+    /* padding-left: 20%; */
+/* } */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+Labels
+label {
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+}
+
+Input fields
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #03080e;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+Buttons
+button {
+    padding: 10px;
+    
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    /* font-size: 24px; */
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #c1d3ee;
+    transform: scale(1.05);
+}
+
+
+.login{
+
+    background: linear-gradient(135deg, #4a90e2, #003399);
+    font-size: 18px;
+    padding: 35px 45px;
+    border-radius: 12px;
+    box-shadow: 50 80px 250px rgba(30, 1, 1, 0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+    margin-left: 600px;
+    margin-top: 100px;
+}
+
+.login h3{
+    font-size: 25px;
+}
+
+</style>
+</head>
+
+<body>
+    
+    <section>
+        
+        <!-- <div class="img">
+            <img src="" alt="">
+        </div> -->
+
+
+        <div class="login">
+            <h3 style="align-items: center; font-weight: bold;">LOGIN</h3>
+
+            <div class="log-form">
+                <form action="#" th:action="@{/logdata}" th:object="${datalogin}" method="post">
+
+                    <label for="username">Username</label>
+                    <input type="text" th:field="*{uname}" placeholder="UserName"> <br> <br>
+                    <label for="password">Password</label>
+                    <input type="password" th:field="*{pass1}" placeholder="Password"> <br><br>
+
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

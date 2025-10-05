@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+<style>
+    /* Apply a background and center the form */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #003399);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20220719/pngtree-online-registration-form-for-modish-form-filling-data-college-registration-photo-image_47654916.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Container styling */
+.reg {
+    background: #fff;
+    padding: 30px 40px;
+    margin-left: 40%;
+    /* margin: 60%; */
+    /* padding-left: 100px; */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Form elements */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+label {
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Inputs */
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+
+/* Focus effect */
+input:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    background: #003399;
+    transform: scale(1.05);
+}
+
+/* Reset button different color */
+button[type="reset"] {
+    background: #e74c3c;
+}
+
+button[type="reset"]:hover {
+    background: #c0392b;
+}
+
+
+
+
+</style>
+</head>
+<body>
+    <div class="reg">
+        <h2 style="align-items: center;color: black;">REGISTER</h2>
+         <div>
+            <form action="#" th:action="@{/regform}" th:object="${datareg}" method="post">
+                <label for="name">Name: </label>
+                <input type="text" th:field="*{name}" placeholder="Name">
+                <label for="username">User Name</label>
+                <input type="text" th:field="*{username}" placeholder="Username">
+                <label for="password">Password</label>
+                <input type="password" th:field="*{password}" placeholder="Password">
+                
+                
+
+                <button type="submit">Sign up</button>
+
+               
+
+                <button type="reset">Reset</button>
+            </form>
+         </div>
+    </div>
+</body>
+</html>

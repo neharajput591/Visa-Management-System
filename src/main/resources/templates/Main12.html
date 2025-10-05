@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Application Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <div class="container mx-auto px-6 py-16">
+            <div class="text-center">
+                <h1 class="text-5xl font-bold mb-4">🌍 Visa Application Guide</h1>
+                <p class="text-xl opacity-90 max-w-2xl mx-auto">Your comprehensive resource for understanding visa requirements, application processes, and travel documentation</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-8 py-4">
+                <button onclick="showSection('requirements')" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-blue-100 hover:text-blue-600">Requirements</button>
+                <button onclick="showSection('process')" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-blue-100 hover:text-blue-600">Process</button>
+                <button onclick="showSection('documents')" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-blue-100 hover:text-blue-600">Documents</button>
+                <button onclick="showSection('apply')" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-blue-100 hover:text-blue-600">Apply Now</button>
+                <button onclick="showSection('tips')" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-blue-100 hover:text-blue-600">Tips</button>
+                <button onclick="showAdminLogin()" class="nav-btn px-6 py-2 rounded-full font-medium transition-colors hover:bg-red-100 hover:text-red-600 text-red-600">Admin</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <!-- Requirements Section -->
+        <section id="requirements" class="section-content">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">📋 Visa Requirements</h2>
+                <p class="text-xl text-gray-600">Essential requirements for different visa types</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-lg card-hover">
+                    <div class="text-4xl mb-4">🏖️</div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Tourist Visa</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Valid passport (6+ months)</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Completed application form</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Recent passport photos</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Travel itinerary</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Proof of accommodation</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Financial statements</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-lg card-hover">
+                    <div class="text-4xl mb-4">💼</div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Business Visa</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Valid passport (6+ months)</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Business invitation letter</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Company registration</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Employment verification</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Meeting schedules</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Financial documents</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-lg card-hover">
+                    <div class="text-4xl mb-4">🎓</div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Student Visa</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Valid passport (6+ months)</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Acceptance letter</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Academic transcripts</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Financial proof</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Health insurance</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Language proficiency</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🔄 Application Process</h2>
+                <p class="text-xl text-gray-600">Step-by-step guide to applying for your visa</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-lg">1</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Research Requirements</h3>
+                            <p class="text-gray-600 text-lg">Check the specific visa requirements for your destination country and purpose of travel. Requirements vary by nationality and visa type.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-lg">2</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Gather Documents</h3>
+                            <p class="text-gray-600 text-lg">Collect all required documents including passport, photos, financial statements, and supporting documents specific to your visa type.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-lg">3</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Complete Application</h3>
+                            <p class="text-gray-600 text-lg">Fill out the visa application form accurately and completely. Double-check all information before submission.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-lg">4</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Schedule Appointment</h3>
+                            <p class="text-gray-600 text-lg">Book an appointment at the embassy, consulate, or visa application center. Some countries offer online applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-lg">5</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Attend Interview</h3>
+                            <p class="text-gray-600 text-lg">Attend your visa interview (if required) with all documents. Be prepared to answer questions about your travel plans.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center font-bold text-lg">6</div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3 text-gray-800">Receive Decision</h3>
+                            <p class="text-gray-600 text-lg">Wait for the visa decision and collect your passport. Processing times vary by country and visa type.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documents Section -->
+        <section id="documents" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">📄 Required Documents</h2>
+                <p class="text-xl text-gray-600">Essential documents for your visa application</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-6 text-gray-800 flex items-center">
+                        <span class="text-3xl mr-3">📋</span>Basic Documents
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Valid Passport</h4>
+                                <p class="text-gray-600">Must be valid for at least 6 months beyond travel date</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Passport Photos</h4>
+                                <p class="text-gray-600">Recent photos meeting specific size requirements</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Application Form</h4>
+                                <p class="text-gray-600">Completed and signed visa application</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Travel Itinerary</h4>
+                                <p class="text-gray-600">Flight bookings and travel plans</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-6 text-gray-800 flex items-center">
+                        <span class="text-3xl mr-3">💰</span>Financial Documents
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Bank Statements</h4>
+                                <p class="text-gray-600">Last 3-6 months showing sufficient funds</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Employment Letter</h4>
+                                <p class="text-gray-600">Proof of employment and salary</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Tax Returns</h4>
+                                <p class="text-gray-600">Recent tax documents if required</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Sponsorship Letter</h4>
+                                <p class="text-gray-600">If someone else is funding your trip</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apply Section -->
+        <section id="apply" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">📝 Visa Application Form</h2>
+                <p class="text-xl text-gray-600">Complete your visa application online</p>
+                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mt-6 max-w-2xl mx-auto">
+                    <p class="text-yellow-800 font-medium">⚠️ Demo Form - This is a sample application form for demonstration purposes only</p>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <form id="visaForm" class="bg-white rounded-xl shadow-lg p-8">
+                    <!-- Personal Information -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">👤 Personal Information</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name *</label>
+                                <input type="text" name="firstName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name *</label>
+                                <input type="text" name="lastName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Date of Birth *</label>
+                                <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Nationality *</label>
+                                <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Nationality</option>
+                                    <option value="US">United States</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="JP">Japan</option>
+                                    <option value="IN">India</option>
+                                    <option value="CN">China</option>
+                                    <option value="BR">Brazil</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Gender *</label>
+                                <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Marital Status</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Status</option>
+                                    <option value="single">Single</option>
+                                    <option value="married">Married</option>
+                                    <option value="divorced">Divorced</option>
+                                    <option value="widowed">Widowed</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">📧 Contact Information</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                                <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                                <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Alternative Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Current Address *</label>
+                                <textarea required rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passport Information -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">📘 Passport Information</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Passport Number *</label>
+                                <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Passport Issue Date *</label>
+                                <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Passport Expiry Date *</label>
+                                <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Place of Issue *</label>
+                                <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Travel Information -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">✈️ Travel Information</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Visa Type *</label>
+                                <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Visa Type</option>
+                                    <option value="tourist">Tourist Visa</option>
+                                    <option value="business">Business Visa</option>
+                                    <option value="student">Student Visa</option>
+                                    <option value="work">Work Visa</option>
+                                    <option value="transit">Transit Visa</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Destination Country *</label>
+                                <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Country</option>
+                                    <option value="US">United States</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="JP">Japan</option>
+                                    <option value="SG">Singapore</option>
+                                    <option value="UAE">UAE</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Intended Arrival Date *</label>
+                                <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Intended Departure Date *</label>
+                                <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Purpose of Visit *</label>
+                                <textarea required rows="3" placeholder="Please describe the purpose of your visit..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Employment Information -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">💼 Employment Information</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Employment Status *</label>
+                                <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select Status</option>
+                                    <option value="employed">Employed</option>
+                                    <option value="self-employed">Self-Employed</option>
+                                    <option value="student">Student</option>
+                                    <option value="retired">Retired</option>
+                                    <option value="unemployed">Unemployed</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Occupation</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Employer Name & Address</label>
+                                <textarea rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Questions -->
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800 border-b border-gray-200 pb-3">❓ Additional Questions</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-3">Have you ever been refused a visa to any country?</label>
+                                <div class="flex space-x-6">
+                                    <label class="flex items-center">
+                                        <input type="radio" name="visa_refused" value="yes" class="mr-2">
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="radio" name="visa_refused" value="no" class="mr-2">
+                                        <span>No</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-3">Have you ever been convicted of a crime?</label>
+                                <div class="flex space-x-6">
+                                    <label class="flex items-center">
+                                        <input type="radio" name="criminal_record" value="yes" class="mr-2">
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="radio" name="criminal_record" value="no" class="mr-2">
+                                        <span>No</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Declaration -->
+                    <div class="mb-8">
+                        <div class="bg-gray-50 rounded-lg p-6">
+                            <h3 class="text-xl font-semibold mb-4 text-gray-800">📋 Declaration</h3>
+                            <div class="flex items-start space-x-3">
+                                <input type="checkbox" required id="declaration" class="mt-1">
+                                <label for="declaration" class="text-sm text-gray-700">
+                                    I declare that all information provided in this application is true and complete to the best of my knowledge. 
+                                    I understand that providing false information may result in the refusal of my visa application and may affect future applications.
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-12 py-4 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-purple-700 transform hover:scale-105 transition-all duration-200 shadow-lg">
+                            Submit Application
+                        </button>
+                        <p class="text-sm text-gray-500 mt-4">
+                            Processing time: 5-15 business days
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Admin Login Section -->
+        <section id="admin-login" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">🔐 Admin Login</h2>
+                <p class="text-xl text-gray-600">Access the admin panel to manage visa applications</p>
+            </div>
+
+            <div class="max-w-md mx-auto">
+                <form id="adminLoginForm" class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="mb-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Username</label>
+                        <input type="text" id="adminUsername" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+                        <input type="password" id="adminPassword" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent">
+                    </div>
+                    <button type="submit" class="w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                        Login to Admin Panel
+                    </button>
+                    <p class="text-xs text-gray-500 mt-4 text-center">
+                        Demo credentials: admin / admin123
+                    </p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Admin Panel Section -->
+        <section id="admin-panel" class="section-content hidden">
+            <div class="flex justify-between items-center mb-8">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-2">👨‍💼 Admin Panel</h2>
+                    <p class="text-xl text-gray-600">Manage visa applications and view statistics</p>
+                </div>
+                <button onclick="adminLogout()" class="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors">
+                    Logout
+                </button>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="grid md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-medium text-gray-600">Total Applications</p>
+                            <p class="text-3xl font-bold text-gray-900" id="totalApplications">0</p>
+                        </div>
+                        <div class="text-3xl">📊</div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-medium text-gray-600">Pending Review</p>
+                            <p class="text-3xl font-bold text-yellow-600" id="pendingApplications">0</p>
+                        </div>
+                        <div class="text-3xl">⏳</div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-medium text-gray-600">Approved</p>
+                            <p class="text-3xl font-bold text-green-600" id="approvedApplications">0</p>
+                        </div>
+                        <div class="text-3xl">✅</div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-medium text-gray-600">Rejected</p>
+                            <p class="text-3xl font-bold text-red-600" id="rejectedApplications">0</p>
+                        </div>
+                        <div class="text-3xl">❌</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Applications Table -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="px-6 py-4 border-b border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800">Recent Applications</h3>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Reference</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Applicant</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Visa Type</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Destination</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="applicationsTableBody" class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td colspan="7" class="px-6 py-8 text-center text-gray-500">
+                                    No applications submitted yet
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Details Modal -->
+        <div id="applicationModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+            <div class="flex items-center justify-center min-h-screen p-4">
+                <div class="bg-white rounded-xl max-w-4xl w-full max-h-screen overflow-y-auto">
+                    <div class="p-6 border-b border-gray-200">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-2xl font-semibold text-gray-800">Application Details</h3>
+                            <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="modalContent" class="p-6">
+                        <!-- Application details will be loaded here -->
+                    </div>
+                    <div class="p-6 border-t border-gray-200 flex justify-end space-x-4">
+                        <button onclick="updateApplicationStatus('approved')" class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                            Approve
+                        </button>
+                        <button onclick="updateApplicationStatus('rejected')" class="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors">
+                            Reject
+                        </button>
+                        <button onclick="closeModal()" class="bg-gray-300 text-gray-700 px-6 py-2 rounded-lg hover:bg-gray-400 transition-colors">
+                            Close
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <section id="tips" class="section-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">💡 Expert Tips</h2>
+                <p class="text-xl text-gray-600">Insider advice for a successful visa application</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 border border-blue-200">
+                    <div class="text-4xl mb-4">⏰</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Apply Early</h3>
+                    <p class="text-gray-600">Start your application process at least 4-6 weeks before your planned travel date to avoid delays.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 border border-green-200">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Be Accurate</h3>
+                    <p class="text-gray-600">Ensure all information is accurate and consistent across all documents. Any discrepancies can lead to rejection.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 border border-purple-200">
+                    <div class="text-4xl mb-4">📞</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Contact Embassy</h3>
+                    <p class="text-gray-600">When in doubt, contact the embassy or consulate directly for clarification on requirements.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-8 border border-orange-200">
+                    <div class="text-4xl mb-4">💼</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Professional Help</h3>
+                    <p class="text-gray-600">Consider using a visa service or immigration lawyer for complex cases or if you've been refused before.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-red-50 to-red-100 rounded-xl p-8 border border-red-200">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Double Check</h3>
+                    <p class="text-gray-600">Review your application multiple times before submission. Small errors can cause significant delays.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-teal-50 to-teal-100 rounded-xl p-8 border border-teal-200">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Track Application</h3>
+                    <p class="text-gray-600">Keep track of your application status and respond promptly to any requests for additional information.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-2xl font-semibold mb-4">Important Disclaimer</h3>
+            <p class="text-gray-300 max-w-3xl mx-auto mb-6">
+                This website provides general information about visa applications and should not be considered as official advice. 
+                Visa requirements and processes can change frequently and vary by country and individual circumstances. 
+                Always consult the official embassy or consulate website for the most current and accurate information.
+            </p>
+            <p class="text-gray-400">
+                For official visa applications, please visit the relevant embassy or consulate website or authorized visa application centers.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Application storage
+        let applications = JSON.parse(localStorage.getItem('visaApplications')) || [];
+        let currentApplication = null;
+        let isAdminLoggedIn = false;
+
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section-content');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.remove('hidden');
+            
+            // Update navigation buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-blue-500', 'text-white', 'bg-red-500');
+                btn.classList.add('text-gray-600');
+            });
+            
+            // Highlight active button
+            if (event && event.target) {
+                if (sectionId === 'admin-panel') {
+                    event.target.classList.add('bg-red-500', 'text-white');
+                } else {
+                    event.target.classList.add('bg-blue-500', 'text-white');
+                }
+                event.target.classList.remove('text-gray-600');
+            }
+            
+            // Smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showAdminLogin() {
+            if (isAdminLoggedIn) {
+                showSection('admin-panel');
+                loadApplications();
+            } else {
+                showSection('admin-login');
+            }
+        }
+
+        // Admin login handler
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('adminUsername').value;
+            const password = document.getElementById('adminPassword').value;
+            
+            if (username === 'admin' && password === 'admin123') {
+                isAdminLoggedIn = true;
+                showSection('admin-panel');
+                loadApplications();
+                updateStatistics();
+            } else {
+                alert('Invalid credentials. Please try again.');
+            }
+        });
+
+        function adminLogout() {
+            isAdminLoggedIn = false;
+            showSection('requirements');
+            // Reset navigation
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-blue-500', 'text-white', 'bg-red-500');
+                btn.classList.add('text-gray-600');
+            });
+            const firstNavBtn = document.querySelector('.nav-btn');
+            firstNavBtn.classList.add('bg-blue-500', 'text-white');
+            firstNavBtn.classList.remove('text-gray-600');
+        }
+
+        // Form submission handler
+        document.getElementById('visaForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(e.target);
+            const applicationData = {
+                id: 'VA-' + Date.now(),
+                firstName: formData.get('firstName') || e.target.querySelector('input[type="text"]').value,
+                lastName: formData.get('lastName') || e.target.querySelectorAll('input[type="text"]')[1].value,
+                email: e.target.querySelector('input[type="email"]').value,
+                phone: e.target.querySelector('input[type="tel"]').value,
+                nationality: e.target.querySelector('select').value,
+                visaType: e.target.querySelectorAll('select')[1].value,
+                destination: e.target.querySelectorAll('select')[2].value,
+                arrivalDate: e.target.querySelectorAll('input[type="date"]')[1].value,
+                departureDate: e.target.querySelectorAll('input[type="date"]')[2].value,
+                purpose: e.target.querySelector('textarea').value,
+                status: 'pending',
+                submissionDate: new Date().toISOString().split('T')[0],
+                submissionTime: new Date().toLocaleString()
+            };
+
+            // Add form field names for better data collection
+            const inputs = e.target.querySelectorAll('input, select, textarea');
+            inputs.forEach((input, index) => {
+                if (input.value && input.type !== 'submit' && input.type !== 'checkbox') {
+                    const label = input.previousElementSibling?.textContent || `field_${index}`;
+                    applicationData[label.replace(/[^a-zA-Z0-9]/g, '_').toLowerCase()] = input.value;
+                }
+            });
+            
+            // Store application
+            applications.push(applicationData);
+            localStorage.setItem('visaApplications', JSON.stringify(applications));
+            
+            // Show success message
+            const form = e.target;
+            const successMessage = document.createElement('div');
+            successMessage.className = 'bg-green-50 border border-green-200 rounded-lg p-6 text-center';
+            successMessage.innerHTML = `
+                <div class="text-4xl mb-4">✅</div>
+                <h3 class="text-2xl font-semibold text-green-800 mb-2">Application Submitted Successfully!</h3>
+                <p class="text-green-700 mb-4">Your visa application has been received and is being processed.</p>
+                <p class="text-sm text-green-600">Application Reference: ${applicationData.id}</p>
+                <p class="text-sm text-green-600 mt-2">You will receive a confirmation email shortly.</p>
+                <button onclick="location.reload()" class="mt-4 bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                    Submit Another Application
+                </button>
+            `;
+            
+            form.parentNode.replaceChild(successMessage, form);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        function loadApplications() {
+            const tableBody = document.getElementById('applicationsTableBody');
+            
+            if (applications.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="7" class="px-6 py-8 text-center text-gray-500">
+                            No applications submitted yet
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tableBody.innerHTML = applications.map(app => `
+                <tr class="hover:bg-gray-50">
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${app.id}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${app.firstName} ${app.lastName}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${app.visaType || 'N/A'}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${app.destination || 'N/A'}</td>
+                    <td class="px-6 py-4 whitespace-nowrap">
+                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${getStatusColor(app.status)}">
+                            ${app.status.charAt(0).toUpperCase() + app.status.slice(1)}
+                        </span>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${app.submissionDate}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                        <button onclick="viewApplication('${app.id}')" class="text-blue-600 hover:text-blue-900 mr-3">View</button>
+                        <button onclick="deleteApplication('${app.id}')" class="text-red-600 hover:text-red-900">Delete</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function getStatusColor(status) {
+            switch(status) {
+                case 'pending': return 'bg-yellow-100 text-yellow-800';
+                case 'approved': return 'bg-green-100 text-green-800';
+                case 'rejected': return 'bg-red-100 text-red-800';
+                default: return 'bg-gray-100 text-gray-800';
+            }
+        }
+
+        function updateStatistics() {
+            const total = applications.length;
+            const pending = applications.filter(app => app.status === 'pending').length;
+            const approved = applications.filter(app => app.status === 'approved').length;
+            const rejected = applications.filter(app => app.status === 'rejected').length;
+
+            document.getElementById('totalApplications').textContent = total;
+            document.getElementById('pendingApplications').textContent = pending;
+            document.getElementById('approvedApplications').textContent = approved;
+            document.getElementById('rejectedApplications').textContent = rejected;
+        }
+
+        function viewApplication(id) {
+            const application = applications.find(app => app.id === id);
+            if (!application) return;
+
+            currentApplication = application;
+            
+            const modalContent = document.getElementById('modalContent');
+            modalContent.innerHTML = `
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-3">Personal Information</h4>
+                        <div class="space-y-2 text-sm">
+                            <p><span class="font-medium">Name:</span> ${application.firstName} ${application.lastName}</p>
+                            <p><span class="font-medium">Email:</span> ${application.email}</p>
+                            <p><span class="font-medium">Phone:</span> ${application.phone}</p>
+                            <p><span class="font-medium">Nationality:</span> ${application.nationality || 'N/A'}</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-3">Travel Information</h4>
+                        <div class="space-y-2 text-sm">
+                            <p><span class="font-medium">Visa Type:</span> ${application.visaType || 'N/A'}</p>
+                            <p><span class="font-medium">Destination:</span> ${application.destination || 'N/A'}</p>
+                            <p><span class="font-medium">Arrival:</span> ${application.arrivalDate || 'N/A'}</p>
+                            <p><span class="font-medium">Departure:</span> ${application.departureDate || 'N/A'}</p>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-semibold text-gray-800 mb-3">Purpose of Visit</h4>
+                        <p class="text-sm text-gray-600">${application.purpose || 'N/A'}</p>
+                    </div>
+                    <div class="md:col-span-2">
+                        <h4 class="font-semibold text-gray-800 mb-3">Application Details</h4>
+                        <div class="space-y-2 text-sm">
+                            <p><span class="font-medium">Reference:</span> ${application.id}</p>
+                            <p><span class="font-medium">Status:</span> 
+                                <span class="px-2 py-1 text-xs rounded-full ${getStatusColor(application.status)}">
+                                    ${application.status.charAt(0).toUpperCase() + application.status.slice(1)}
+                                </span>
+                            </p>
+                            <p><span class="font-medium">Submitted:</span> ${application.submissionTime}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('applicationModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('applicationModal').classList.add('hidden');
+            currentApplication = null;
+        }
+
+        function updateApplicationStatus(status) {
+            if (!currentApplication) return;
+            
+            const index = applications.findIndex(app => app.id === currentApplication.id);
+            if (index !== -1) {
+                applications[index].status = status;
+                localStorage.setItem('visaApplications', JSON.stringify(applications));
+                loadApplications();
+                updateStatistics();
+                closeModal();
+                
+                // Show success message
+                const message = status === 'approved' ? 'Application approved successfully!' : 'Application rejected.';
+                alert(message);
+            }
+        }
+
+        function deleteApplication(id) {
+            if (confirm('Are you sure you want to delete this application?')) {
+                applications = applications.filter(app => app.id !== id);
+                localStorage.setItem('visaApplications', JSON.stringify(applications));
+                loadApplications();
+                updateStatistics();
+            }
+        }
+        
+        // Initialize first section
+        document.addEventListener('DOMContentLoaded', function() {
+            const firstNavBtn = document.querySelector('.nav-btn');
+            firstNavBtn.classList.add('bg-blue-500', 'text-white');
+            firstNavBtn.classList.remove('text-gray-600');
+            
+            // Load applications if admin is logged in
+            if (isAdminLoggedIn) {
+                loadApplications();
+                updateStatistics();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'983285d8c0970cfe',t:'MTc1ODU1MTY2My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

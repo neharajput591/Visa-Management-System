@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Extended data</title>
+
+    <style>
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #86b5e4, #c159d5);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+/* Form container */
+div {
+    background: #ffffff; /* white background for the form */
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 450px;
+    text-align: left;
+}
+
+/* Form heading */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* Form elements */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #444;
+}
+
+/* Text inputs */
+input[type="text"] {
+    padding-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect */
+input[type="text"]:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+/* Buttons */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    background: #003399;
+    transform: scale(1.05);
+}
+
+/* Hidden fields should not affect layout */
+input[type="hidden"] {
+    display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+    div {
+        padding: 30px 20px;
+    }
+    input[type="text"], button {
+        font-size: 16px;
+    }
+}
+</style>
+
+</head>
+<body>
+    
+
+     <div>
+        <form action="#" th:action="@{/saveextenddata}" th:object="${updatedextenddata}" method="post">
+
+            <label for="name">First Name</label>
+            <input type="text" th:field="*{firstname}" placeholder="First Name"><br>
+            <label for="mid_name">Mid Name</label>
+            <input type="text" th:field="*{mid_name}" placeholder="Mid Name"><br>
+            <label for="last_name">Last Name</label>
+            <input type="text" th:field="*{last_name}" placeholder="Last Name"><br>
+            <!-- <label for="dob">Date of birth</label> -->
+            <!-- <input type="hidden" th:field="*{DOB}" placeholder="DOB"><br> -->
+            <!-- <label for="gender">Gender</label> -->
+            <!-- <input type="hidden" name="male" id="male" th:field="*{Gender}" value="male"> -->
+            <!-- <input type="hidden" name="male" id="male" th:field="${gender}"> -->
+            <!-- <input type="hidden" name="male" id="female" th:field="*{Gender}" value="female"><br> -->
+
+            <!-- <label for="email">Email</label> -->
+            <!-- <input type="hidden" th:field="*{email}"><br> -->
+            <!-- <label for="phone">Phone</label> -->
+            <!-- <input type="hidden" th:field="*{phone}"><br> -->
+            <label for="country">Country</label>
+            <input type="text"  th:field="*{country}"><br>
+            <!-- <label for="visa_type">Visa Type</label> -->
+            <!-- <input type="hidden" th:field="*{visatype}" value="Bussiness">
+            <input type="hidden" th:field="*{visatype}" value="Tourist">
+            <input type="hidden" th:field="*{visatype}" value="Student"><br> -->
+
+            <!-- <label for="passport_id">Passport Id</label> -->
+            <!-- <input type="hidden" th:field="*{passport_id}"><br> -->
+
+            <!-- <label for="issue_date">Issue Date</label> -->
+            <!-- <input type="hidden" th:field="*{issue_date}"><br> -->
+
+            <label for="days">Days(include current days + extended days)</label>
+            <input type="text" th:field="*{days}"><br>
+
+            <button type="submit">Update</button>
+
+
+        </form>
+    </div>
+</body>
+</html>

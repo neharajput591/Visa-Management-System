@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Visa</title>
+
+    <style>
+        /* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #003399);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBuJmpETUHbqrGIaMvehXH_HHLHrw-3R7lNw&s");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    /* display: flex; */
+    justify-content: center;
+    padding: 40px 0; /* top/bottom padding instead of vertical centering */
+}
+
+
+/* Container styling */
+div {
+    background: white;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    margin-left:320px ;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h4 {
+    text-align: center;
+    color: whitesmoke;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Labels */
+label {
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+/* Radio buttons spacing */
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+/* Button */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #003399;
+    transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; font-weight: bolder;">Apply for Visa</h1>
+    <h4>Give the detils according to your passport</h4>
+
+    <div>
+        <form action="#" th:action="@{/visadetail}" th:object="${visadata}" method="post">
+
+            <label for="name">First Name</label>
+            <input type="text" th:field="*{firstname}" placeholder="First Name" required>
+            <label for="mid_name">Mid Name</label>
+            <input type="text" th:field="*{mid_name}" placeholder="Mid Name">
+            <label for="last_name">Last Name</label>
+            <input type="text" th:field="*{last_name}" placeholder="Last Name" required>
+            <label for="dob">Date of birth</label>
+            <input type="date" th:field="*{DOB}" placeholder="DOB" required>
+            <label>Gender</label>
+<label><input type="radio" th:field="*{Gender}" value="male"> Male</label>
+<label><input type="radio" th:field="*{Gender}" value="female"> Female</label>
+
+            <label for="email">Email</label>
+            <input type="email" th:field="*{email}" required >
+            <label for="phone">Phone</label>
+            <input type="text" th:field="*{phone}" required>
+            <label for="country">Country</label>
+            <input type="text"  th:field="*{country}" required>
+            <!-- <label for="visa_type">Visa Type</label> -->
+            <label>Visa Type</label >
+<label><input type="radio" th:field="*{visatype}" value="Bussiness"> Bussiness</label>
+<label><input type="radio" th:field="*{visatype}" value="Tourist"> Tourist</label>
+<label><input type="radio" th:field="*{visatype}" value="Student"> Student</label>
+
+
+            <label for="passport_id">Passport Id</label>
+            <input type="text" th:field="*{passport_id}" required>
+
+            <label for="issue_date">Issue Date</label>
+            <input type="date" th:field="*{issue_date}" required>
+
+            <label for="days">Days</label>
+            <input type="text" th:field="*{days}" required>
+
+            <button type="submit">Apply</button>
+
+
+        </form>
+    </div>
+</body>
+</html>

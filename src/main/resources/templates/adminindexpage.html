@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+
+    <style>
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #003399); /* blue gradient */
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container styling */
+div {
+    background: #fff; /* white background for contrast */
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Links styling */
+div a {
+    display: block;
+    text-decoration: none;
+    color: #c9580d;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 15px 0;
+    padding: 12px 0;
+    border-radius: 8px;
+    background-color: #f09aac;
+    transition: background 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+div a:hover {
+    background-color: #4a90e2;
+    color: white;
+    transform: scale(1.05);
+}
+</style>
+
+</head>
+<body>
+    <div>
+        <a th:href="@{/checkAppliedVisa}">Check Applied Visa</a><br>
+        <a th:href="@{/ViewPayments}">View Payments</a><br>
+        <!-- <a th:href="@{/CheckExtendedVisaAppeals}">Check Extended Visa Appeals </a><br> -->
+        <a th:href="@{/UpdateVisaCharges}">Update Visa Charges</a><br>
+    </div>
+</body>
+</html>

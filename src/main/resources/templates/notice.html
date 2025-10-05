@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Important Updates</title>
+
+       <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* background: #f7f9fc; */
+            background: linear-gradient(135deg, #86baee, #ce6aea);
+            margin: 0;
+            padding: 20px;
+        }
+        .notice-board {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .notice-list {
+            list-style: none;
+            padding: 0;
+        }
+        .notice-list li {
+            background: #f0f4ff;
+            margin: 12px 0;
+            padding: 15px 20px;
+            border-left: 6px solid #3a7bd5;
+            border-radius: 8px;
+            font-size: 16px;
+            color: #333;
+            transition: transform 0.2s;
+        }
+        .notice-list li:hover {
+            transform: translateX(5px);
+            background: #eaf0ff;
+        }
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+        <div class="notice-board">
+        <h1>📢 Visa Information & Notices</h1>
+        <ul class="notice-list">
+            <li th:each="notice : ${notices}" th:text="${notice}"></li>
+        </ul>
+        <p style="text-align:center; margin-top:20px; font-size:14px; color:#777;">
+            Stay updated with the latest visa rules and announcements.
+        </p>
+    </div>
+</body>
+</html>

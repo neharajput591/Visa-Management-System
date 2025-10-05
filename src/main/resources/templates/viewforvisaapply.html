@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <style>
+    /* Body styling */
+    body {
+        font-family: 'Arial', sans-serif;
+        background-image: url("https://images.vexels.com/media/users/3/221668/raw/bff9c8ff9948ac06f8b5f6f6b74e26a4-professional-laptop-screen-mockup.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        /* background-position: ; */
+        /* background: linear-gradient(135deg, #4a90e2, #003399); */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* min-height: 100vh; */
+        margin: 0;
+        padding: 20px;
+    }
+
+    /* White box container */
+    /* .form-container {
+        background: #fff;  /* white box */
+        /* padding: 40px 50px;
+        border-radius: 15px;
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+        width: 360px;
+        text-align: center;
+        animation: fadeInUp 0.8s ease-out;
+    }  */
+
+    /* Form heading */
+    /* h2 {
+        margin-bottom: 25px;
+        color: #333;
+        font-size: 26px;
+        font-weight: bold;
+    } */
+
+    /* Labels */
+    /* label {
+        display: block;
+        font-weight: 600;
+        color: #444;
+        margin-bottom: 8px;
+        text-align: left;
+    } */
+
+    /* Input fields */
+    /* input[type="text"] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        font-size: 15px;
+        transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    input[type="text"]:focus {
+        border-color: #4a90e2;
+        outline: none;
+        box-shadow: 0 0 8px rgba(74, 144, 226, 0.5);
+    } */
+
+    /* Button */
+    /* button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: #4a90e2;
+        color: #fff;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background: #003399;
+        transform: scale(1.05);
+    } */
+
+    /* Fade in animation */
+    /* @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    } */
+
+    /* Responsive */
+    /* @media (max-width: 400px) {
+        .form-container {
+            width: 100%;
+            padding: 30px 20px;
+        }
+    } */
+     .frm{
+        background-color: rgb(240, 235, 235);
+        padding-left: 8%;
+        padding-top: 9%;
+        padding-right: 14%;
+        padding-bottom: 18%;
+        box-shadow: 0px 8px 16px 4px rgb(109, 103, 103);
+        margin-top: 11%;
+        margin-left: 3%;
+        margin-bottom: 6%;
+        /* margin-left: 0%; */
+     }
+</style>
+</head>
+<body>
+    <div class="frm">
+        <form action="#" th:action="@{/viewAppliedVisa}" th:object="${nameforvisaview}" method="post">
+            <label for="">Name</label>
+            <input type="text" th:field="*{firstname}" placeholder="name">
+
+            <button type="submit">View</button>
+        </form>
+    </div>
+</body>
+</html>

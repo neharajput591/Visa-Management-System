@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>view last date</title>
+</head>
+<body>
+        <div class="table-container">
+         <h1>Applied Visa </h1>
+        <h3>Enquiry List</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Start date</th>
+                    <th>Duration</th>
+                    <th>Last date</th>
+                    
+
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="calenderdate:${lastDate}">
+                    <!-- <td th:text="${calenderdate.startDate}"></td>
+                    <td th:text="${calenderdate.days}"></td> -->
+                    <td th:text="${lastDate}"></td>
+                    
+
+
+             
+                   
+
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

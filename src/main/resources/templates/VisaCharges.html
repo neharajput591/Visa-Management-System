@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Charges</title>
+
+    <style>
+    /* Body styling */
+    body {
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #86baee, #ae2fd1); /* light background */
+        margin: 0px;
+        padding: 40px 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Container */
+    .table-container {
+        background: #e47d7d; /* white table background */
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        width: 100%;
+        max-width: 1600px;
+    }
+
+    /* Headings */
+    h1, h3 {
+        text-align: center;
+        color: #1f2937; /* dark text */
+        margin-bottom: 20px;
+    }
+
+    /* Table styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 12px 15px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #280886; /* blue header */
+        color: white;
+        font-weight: 600;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: white; /* light striped rows */
+    }
+
+    tbody tr:nth-child(odd) {
+        background-color: rgb(222, 221, 221); /* light striped rows */
+    }
+
+    tbody tr:hover {
+        background-color: #b8b9b9;
+        transform: scale(1.01);
+        transition: all 0.2s;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        table, thead, tbody, th, td, tr {
+            display: block;
+        }
+        th {
+            text-align: right;
+        }
+        td {
+            text-align: right;
+            padding-left: 50%;
+            position: relative;
+        }
+        td::before {
+            content: attr(data-label);
+            position: absolute;
+            left: 15px;
+            width: 45%;
+            font-weight: bold;
+            text-align: left;
+        }
+    }
+</style>
+</head>
+<body>
+    <div>
+        <h1>Visa Charges</h1>
+        <h3>List of visa charges for different Countries from <b>INDIA</b> according to Visa type</h3>
+
+        <table class="table-container">
+              <thead>
+                <tr>
+                    <th>Country</th>
+                    <th>Visa Type</th>
+                    <th>Price</th>
+                    <th>Days</th>
+                 
+
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="VisaCharges:${visacharge}">
+                    <td th:text="${VisaCharges.countryname}"></td>
+                    <td th:text="${VisaCharges.visa_type}"></td>
+                    <td th:text="${VisaCharges.price}"></td>
+                    <td th:text="${VisaCharges.days}"></td>
+                     
+
+
+             
+                    <!-- <td><a th:href="@{/changePassword/{id}(id=${Register.id})}" class="btn update-btn">Update</a>
+                        <a th:href="@{/deleteEnquiry/{id}(id=${Register.id})}" class="btn delete-btn">Delete</a>
+                    </td> -->
+
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

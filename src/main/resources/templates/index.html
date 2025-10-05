@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Management System</title>
+    <!-- <link rel="stylesheet" th:href="index.css"> -->
+
+    <style>
+        /* header{
+            background-color: rgb(66, 66, 248);
+            padding-top: 2%;
+            padding-bottom: 2%;
+            font-size: 30px;
+        }
+        a{
+            color: black;
+        }
+        #visa{
+            margin-left: 5%;
+        }
+        #evisa{
+
+            /* margin: 20%; */
+        /* margin-left: 30%;
+            margin-top: 5%;
+            text-align: center;
+
+        }
+        #log{
+            margin-right: 3%;
+            margin-left: 18%;
+        }
+        #content{
+            color: black;
+            /* background-color: rgb(132, 232, 232); */
+        /* padding-right: 20%; */
+        /* margin-right: 75%; */
+
+        /* font-size: 150%;
+        }
+        #container{
+            /* margin-left: 50%; */
+        /* background-image: url("https://www.shutterstock.com/image-vector/airplane-cloud-blue-passport-luggage-260nw-2305845281.jpg");
+            background-attachment: fixed;
+            background-size: cover;
+            background-repeat: no-repeat;
+        } */
+        /* #container1{
+            font-size: 25px;
+            margin-left: 70%;
+            margin-top: 20%;
+        }
+        a.a12{ */
+
+        /* padding: 5%; */
+        /* padding-left: 2%; */
+        /* margin-bottom: 5%; */
+        /* /* 
+        }
+        #a1,#a2,#a3,#a4,#a5{
+            margin-bottom: 5%;
+            padding-bottom: 5%; */
+        /* }  */
+
+
+
+
+
+        /* Reset
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+        /* Header */
+        /* header {
+    background: linear-gradient(90deg, #4a90e2, #003399);
+    padding: 1.5% 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.4rem;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+} */
+
+        /* header a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s, transform 0.2s;        
+    color will change in 0.3s and on hover it will take 0.2s to get zoom 
+}
+
+header a:hover {
+    color: #ffd700;
+    transform: scale(1.05); 
+    /transform : scale(1.05) == zoom the content on hover
+} */
+
+        /* Background container */
+        /* #container {
+    background-image: url("https://www.shutterstock.com/image-vector/airplane-cloud-blue-passport-luggage-260nw-2305845281.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 88vh;
+    display: flex;
+    flex-direction:column-reverse;
+    /* justify-content: center; */
+        /* padding: 20px;
+    position: relative;
+} */
+
+        /* Semi-transparent overlay for readability */
+        /* #container::before {
+    content: "";
+    position: absolute; */
+        /* top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 50, 0.4);
+    z-index: 1;
+}
+
+/* Content on top of overlay */
+        /* #container1 {
+    font-size: 2rem;
+    text-align: right; */
+        /* margin-right: 8%;
+    z-index: 2;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+#container1 h3 {
+    margin-bottom: 15px;
+} */
+
+        /* Floating options icon */
+        /* #container > a img {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+    z-index: 2;
+}
+
+#container > a img:hover {
+    transform: rotate(20deg) scale(1.1);
+} */
+
+        /* Optional navigation (commented block) */
+        /* #a1,#a2,#a3,#a4,#a5 { */
+        /* margin-bottom: 10px;
+    display: inline-block;
+    padding: 10px 18px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.3s, transform 0.2s;
+} */
+
+        /* #a1:hover, #a2:hover, #a3:hover, #a4:hover, #a5:hover {
+    background: #f45207db;
+    transform: scale(1.05);
+} */
+
+        /* Smooth fade-in effect
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-size: cover;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+            background: linear-gradient(135deg, rgb(152, 178, 236), white);
+            min-height: 100vh;
+
+        }
+
+        .navbar {
+            /* background: rgba(225, 255, 255, 0.2); */
+            background-color: #667eea;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(225, 255, 255, 0.2);
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2.0rem;
+            font-weight: bold;
+            color: rgb(51, 41, 41);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+
+        .btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-login {
+            color: rgb(39, 34, 34);
+            background: transparent;
+        }
+
+        .btn-login:hover {
+            background: rgba(225, 255, 255, 0.3);
+        }
+
+        .btn-register {
+            color: rgb(39, 34, 34);
+            background: transparent;
+        }
+
+        .btn-register:hover {
+            background: rgba(225, 255, 255, 0.3);
+        }
+
+        .dropdown {
+            position: relative;
+            /* display: inline-block; */
+            font-size: 1.2rem;
+        }
+
+        .dropdown-btn {
+            color: rgb(39, 34, 34);
+            background: transparent;
+            border: none;
+            padding: 0.5rem 1rem;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .dropdown-btn:hover {
+            background: rgba(225, 255, 255, 0.1);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(225, 255, 255, 0.2);
+            border-radius: 0.5rem;
+            z-index: 1;
+            overflow: hidden;
+
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .dropdown-content .img {
+            margin: auto;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .container {
+            color: rgb(19, 32, 56);
+            text-align: center;
+            /* font-size: 1.5rem; */
+            max-width: 1200px;
+            padding: 3rem 2rem;
+        }
+
+        .hero {
+
+            font-size: 1.5rem;
+
+
+        }
+
+        .hero p {
+            padding: 1rem;
+            padding-left: 12%;
+            font-size: 1.2rem;
+            max-width: 1200px;
+            color: rgb(30, 41, 62);
+            text-align: center;
+        }
+
+        .hero-btn {
+            /* border: radius 20px;0px;  */
+            /* color: #667eea;
+    background-color: white;
+    border-radius: 0.5rem;
+    padding-left: rem;
+    padding-right: 5rem; */
+            /* margin: 0.2rem; */
+
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background-color: rgb(221, 219, 219);
+            color: #667eea;
+            border-color: #395cf8;
+            border-radius: 0.5rem;
+            border-style: solid;
+            padding: 1rem 2rem;
+            font-weight: 600;
+            margin-top: 0.9rem;
+            margin-bottom: 0.9rem;
+            transform: scale(1);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            color: #667eea;
+            border-color: #395cf8;
+            background-color: rgb(228, 227, 227);
+            border-radius: 0.5rem;
+            border-style: solid;
+            /* text-align: center;
+            font-size: 1.2rem;
+            margin-top: 1.2rem;
+            margin-bottom: 1.2rem;
+            padding-top: 2.0%; */
+
+            padding: 1rem 2rem;
+            font-weight: 600;
+            margin-top: 0.9rem;
+            margin-bottom: 0.9rem;
+            transform: scale(1);
+
+
+
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+            color: black;
+        }
+
+
+        .feature-card {
+            background: rgba(90, 123, 240, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 20px 25px rgba(23, 19, 19, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: rgb(23, 16, 16);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            color: rgba(24, 24, 24, 0.7);
+            line-height: 1.6;
+        }
+
+        .feature-icon img {
+            height: 3rem;
+            width: 4rem;
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+        }
+
+        .footer img {
+            height: 2rem;
+            width: 2rem;
+        }
+
+        .contact {
+            padding: 5%;
+            /* padding-right: 50%; */
+        }
+
+        .about {
+            /* padding-left: 60%; */
+        }
+
+        .footer1 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+            gap: 2rem;
+            padding-top: 12px;
+            padding-bottom: 12px;
+            /* margin-top: 20px; */
+        }
+
+        img {
+            height: 40px;
+            width: 40px;
+        }
+
+        .detailsec {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+            gap: 2rem;
+
+        }
+
+        .guarantee{
+            background-color: rgba(90, 123, 240, 0.1);
+            box-shadow: #667eea;
+            margin: 0.5rem;
+            padding: 2rem;
+            border-radius: 1rem;
+        }
+
+        .data
+        {
+            margin: 1.5rem;
+            font-weight: 200;
+            font-size: medium;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+            gap: 2rem;
+        }
+
+        .monitoring1 , .monitoring2{
+
+              margin: 1.5rem;
+            font-weight: 200;
+            font-size: medium;
+            /* margin-top: 10%; */
+            
+            /* gap: 2rem; */
+
+        }
+        .detail1 {
+            /* padding: 10%; */
+            /* display: ; */
+            margin-left: 15%;
+            margin-bottom: 10%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://cdn0.iconfinder.com/data/icons/IS_credit-cards-full_final/512/visa.png"
+                    alt="eVisa Logo" class="logo_img" height="50px" width=auto>
+                eVisa
+            </div>
+
+            <div class="nav-buttons">
+
+                <a th:href="@{/userlogin}" class="btn btn-login">Login</a>
+                <a th:href="@{/userRegister}" class="btn btn-register">Register</a>
+
+
+
+                <div class="dropdown">
+                    <button class="dropdown-btn"> More <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZU8AIPeb4CLca8t6U22xn6D2sqWgWlllpQ&s"
+                            alt="options" height="20px" width="20px"></button>
+                    <!-- <img src="https://thumbs.dreamstime.com/b/more-option-user-interface-outline-icon-logo-vector-illustration-more-option-icon-181633084.jpg" alt=""> -->
+
+                    <div class="dropdown-content">
+
+                        <a th:href="@{/watch}" class="a12"><img
+                                src="https://cdn-icons-png.flaticon.com/512/7655/7655772.png" alt="" height="40px"
+                                width="30px">Announcements</a><br>
+                        <a th:href="@{/calender}" class="a12"><img
+                                src="https://icons.veryicon.com/png/o/miscellaneous/micro-website/important-dates.png"
+                                alt="" height="40px" width="30px">Imp Dates</a><br>
+                        <a th:href="@{/calculate}" class="a12"><img
+                                src="https://boxbot6.github.io/calculator-icon-windows-v1/images/calculator-icon-windows-v1-example-1.png"
+                                alt="" height="40px" width="30px">Calaculate Visa Charge</a><br>
+                        <a th:href="@{/contact}" class="a12"><img
+                                src="https://www.freeiconspng.com/uploads/contact-phone-icon-4.png" alt="" height="30px"
+                                width="30px">Contact us</a><br>
+                        <a th:href="@{/adminlogin}" class="a12"><img
+                                src="https://www.freeiconspng.com/thumbs/login-button-png/login-button-png-0.png" alt=""
+                                height="30px" width="30px">Admin Login</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <section class="hero">
+            <h2>Stremline Your Visa Process</h2>
+            <p>Manage visa applications, track status, and handle documentation with our comprehensive visa management
+                system.</p>
+
+            <div class="hero-btn">
+                <!-- <button>Get Started</button> -->
+                <a th:href="@{/userRegister}" class="btn btn-primary">Get Started</a><br>
+                <a th:href="@{/login}" class="btn btn-secondary">Sign In</a>
+            </div>
+
+        </section>
+
+        <section class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img src="data:image/png;base64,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"
+                        alt="">
+                    <h3>Application Management</h3>
+                </div>
+                <p>Submit and track your visa applications with real-time status updates and comprehensive progress
+                    monitoring.</p>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0qkOqkZQMwzzui27GY7bkztKAY0XaDq1pPg&s"
+                        alt="">
+                    <h3>Document Verification</h3>
+                </div>
+                <p>Document verification is done very shortly. You may get updated within 2-3 days of applying for visa.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmiVyRbbQ-i79Hrl_4YZHAEU5ev-LFV2OMJA&s"
+                        alt="">
+                    <h3>Notifications</h3>
+                </div>
+                <p>Get instant updates on application progress , important deadlines , and required actions.</p>
+            </div>
+        </section>
+    </div>
+
+    <div>
+        <section class="detailsec">
+            <div class="detail1">
+                <img src="https://img.icons8.com/?size=1200&id=edWeqzzivcFl&format=png" alt="circle">
+                <h3>Visa Type:</h3>
+                <h4>Sticker</h4>
+            </div>
+
+            <div class="detail">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjbDAW0uTMmDBX_fAKfa4cOWje5ldJtofukQ&s"
+                    alt="calender">
+                <h4>Length of stay:</h4>
+                <h4>120 days</h4>
+            </div>
+
+            <div class="detail">
+                <img src="https://cdn-icons-png.freepik.com/512/5539/5539547.png" alt="clock">
+                <h4>Validity:</h4>
+                <h4>10 years</h4>
+            </div>
+
+            <div class="detail">
+                <img src="https://cdn-icons-png.freepik.com/512/13945/13945327.png" alt="entry">
+                <h4>Entry:</h4>
+                <h4>Single / Multiple</h4>
+            </div>
+        </section>
+
+        <div class="guarantee">
+            <h3><b>Guaranted Appointment within 15 days of apply</b></h3>
+
+            <section>
+                <div class="data">
+                    <h4>Application :      1587</h4>
+                    <!-- <h4>1587</h4> -->
+
+                    <h4>Appointment within 15 days :       1459</h4>
+                    <!-- <h4>1459</h4> -->
+                </div>
+
+                <hr><br>
+                <h4>How we book appointment 12 months sooner</h4>
+
+                <div class="data">
+                    <div class="monitoring1">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/009/652/218/small_2x/magnifying-glass-icon-isolated-on-white-background-search-illustration-vector.jpg" alt="search" height="20px" width="20px">
+                        <h4>24/7 Appointment Monitoring</h4><br>
+                        <h5>We track openings round the clock, ensuring none are missed</h5>
+                    </div>
+
+                    <div class="monitoring2">
+                        <img src="https://i.pinimg.com/564x/36/4e/f6/364ef601afaed3ddba4e6924fea89fae.jpg" alt="" height="20px" width="20px">
+                        <h4>Instant Booking</h4><br>
+                        <h5>Our team instantly books an appointment the moment it's available.</h5>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div class="how">
+            <h3>How eVisa Process Works ...</h3>
+            <div>
+                
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <hr>
+
+    <div class="footer">
+
+        <footer>
+            <section class="footer1">
+                <div class="contact">
+                    <div class="location">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRavj9_Ks_pfBuHO-3VMC8kxky4mR6ntn-iCg&s"
+                            alt="">
+                        21 Vijay Nagar, Indore, MP , India
+                        452010
+                    </div>
+
+                    <div class="number">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-n5UPpktiBiUFPovCqOxR9BLVkopB-2hHg&s"
+                            alt="">
+                        +91 8634258745
+                    </div>
+
+                    <div class="gmail">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq_XgbdTeWsJCMZEkycxLYQXPu0pl7Cbx9Og&s"
+                            alt="">
+                        evisa@gmail.com
+                    </div>
+                </div>
+
+
+
+                <div class="about">
+                    <h3>About the Company</h3> <br>
+                    <p>We’re your trusted visa partner — making the journey from dreaming to traveling smooth and
+                        stress-free. Whether you’re a student, professional, traveler, or business, we help you: <br>
+
+                        ✔ Apply for the right visa with expert guidance <br>
+                        ✔ See all charges upfront — no surprises! <br>
+                        ✔ Track your application in real-time with instant updates <br>
+                        ✔ Get support for renewals, extensions, or appeals <br> <br>
+
+                        Think of us as your personal visa manager — taking care of the paperwork, fees, and follow-ups,
+                        while you focus on your plans. 🌍✈️</p>
+                </div>
+            </section>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

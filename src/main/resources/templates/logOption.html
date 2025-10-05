@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Successful</title>
+    <style>
+        /* Body styling */
+        /* body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #003399);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+} */
+
+        /* Container styling */
+        /* div {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+    animation: fadeInUp 1s ease-out;
+} */
+
+        /* Links styling */
+        /* a {
+    display: block;
+    padding: 12px 20px;
+    margin: 10px 0;
+    text-decoration: none;
+    color: #fff;
+    background-color: #4a90e2;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+a:hover {
+    background-color: #003399;
+    transform: scale(1.05);
+} */
+
+        /* Animation */
+        /* @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
+
+        body {
+            text-align: center;
+            margin-top: 15px;
+            margin-left: 20px;
+            /* background-color: rgb(189, 239, 239); */
+        }
+
+        img {
+            height: 250px;
+            width: 200px;
+        }
+
+        .apply {
+            box-shadow: 0px 8px 16px 8px rgb(62, 58, 58);
+            margin-left: 10px;
+            margin-right: 900px;
+            /* margin: 50%; */
+        }
+
+        .view {
+            box-shadow: 0px 8px 16px 8px rgb(62, 58, 58);
+            margin-left: 250px;
+            margin-right: 600px;
+
+        }
+
+        button {
+            color: black;
+            background-color: rgb(249, 192, 173);
+
+        }
+
+        button:hover {
+            background-color: rgb(241, 93, 93);
+        }
+
+        a {
+            color: black;
+            font-size: medium;
+        }
+
+        p {
+            padding-bottom: 1px;
+        }
+
+        .opt {
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+            background-color: white;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0px 8px 16px 1.5px rgb(62, 58, 58);
+            /* box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1); */
+            /* transition: transform 0.3s ease; */
+        }
+
+
+
+        .dropdown {
+            position: relative;
+            /* display: inline-block; */
+            font-size: 1.2rem;
+        }
+
+        .dropdown-btn {
+            color: black;
+            background: transparent;
+            border: none;
+            padding: 0.5rem 1rem;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .dropdown-btn:hover {
+            background: rgba(225, 255, 255, 0.1);
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background: rgb(239, 135, 135);
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(225, 255, 255, 0.2);
+            border-radius: 0.5rem;
+            z-index: 1;
+            overflow: hidden;
+
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="opt">
+        <!-- <a th:href="@{/changePassword}">Change Password</a><br> -->
+        <!-- <a th:href="@{/applyVisa}">Apply Visa</a>  on  -->
+        <!-- <a th:href="@{/viewforname}">View Applied Visa</a> on  -->
+        <!-- <a th:href="@{/viewAppliedVisa}">View Applied Visa</a><br> -->
+        <!-- <a th:href="@{/payAndGetVisa}">Pay and Get Visa</a> on -->
+        <!-- <a th:href="@{/extendVisa}">Extand Visa</a>   on -->
+        <!-- <a th:href="@{/payForExtendVisa}">Pay for Extend Visa</a> -->
+
+        <!-- <h1>"loguser:$"</h1> -->
+        <div class="feature-card">
+
+            <img src="https://img3.stockfresh.com/files/k/kikkerdirk/m/82/3552669_stock-photo-apply-now-icon.jpg"
+                alt="Apply Now">
+
+            <button><a th:href="@{/applyVisa}">Apply For Visa</a></button>
+
+            <p>Apply for your visa easily and securely. Just provide the required details as per your visa needs, and
+                we’ll guide you through a smooth and hassle-free process.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbkNLNkJTR9mLvJeK1iWPVIIsZmORAPuLq9w&s"
+                alt="View">
+
+            <button><a th:href="@{/viewforname}" class="dropdown-btn">View Applied Visa</a></button>
+
+            <!-- <button >view</button> -->
+
+            <p> <b> Track. Manage. Plan Your Next Journey.</b></p>
+            <p>From past applications to upcoming trips—everything you need, right at your fingertips</p>
+        </div>
+
+        <div class="feature-card">
+
+            <img src="https://previews.123rf.com/images/valentint/valentint1603/valentint160306958/54270873-online-payment-icon-internet-button-on-white-background.jpg"
+                alt="Pay">
+
+
+            <button><a th:href="@{/payAndGetVisa}">Pay And Get Visa</a></button>
+
+            <p> <b> Pay Securely, Get Your Visa Fast.</b></p>
+            <p>Complete your payment in just a few clicks and receive your visa without any hassle.</p>
+        </div>
+
+        <div class="feature-card">
+
+            <img src="https://www.shutterstock.com/image-illustration/deadline-extended-words-on-wooden-260nw-2310813785.jpg"
+                alt="Extend">
+
+
+            <button><a th:href="@{/extendVisa}">Extand Visa</a></button>
+
+            <p> <b> Extend Your Stay with Ease.</b></p>
+            <p>Seamlessly apply for a visa extension online and continue your journey without interruption.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
